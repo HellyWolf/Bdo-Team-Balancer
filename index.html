@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDO Team Balancer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Black Desert Online Team Balancer</h1>
+
+<div class="card">
+    <h2>Add Player</h2>
+
+    <input type="text" id="playerName" placeholder="Player name">
+
+    <select id="playerClass">
+        <option>Warrior</option>
+        <option>Valkyrie</option>
+        <option>Wizard</option>
+        <option>Witch</option>
+        <option>Ranger</option>
+        <option>Sorceress</option>
+        <option>Berserker</option>
+        <option>Tamer</option>
+        <option>Musa</option>
+        <option>Maehwa</option>
+        <option>Ninja</option>
+        <option>Kunoichi</option>
+        <option>Dark Knight</option>
+        <option>Striker</option>
+        <option>Mystic</option>
+        <option>Lahn</option>
+        <option>Archer</option>
+        <option>Shai</option>
+        <option>Guardian</option>
+        <option>Hashashin</option>
+        <option>Nova</option>
+        <option>Sage</option>
+        <option>Corsair</option>
+        <option>Drakania</option>
+        <option>Woosa</option>
+        <option>Maegu</option>
+        <option>Scholar</option>
+        <option>Dosa</option>
+        <option>Deadeye</option>
+        <option>Wukong</option>
+        <option>Seraph</option>
+    </select>
+
+    <button onclick="addPlayer()">Add</button>
+</div>
+
+<div class="card">
+    <h2>Player List</h2>
+    <div id="playerList"></div>
+</div>
+
+<div class="card">
+    <h2>Team Creation</h2>
+
+    <label>
+        <input type="radio" name="mode" value="teams" checked>
+        Number of teams
+    </label>
+
+    <label>
+        <input type="radio" name="mode" value="size">
+        Team size (Platoon)
+    </label>
+
+    <br><br>
+
+    <div id="teamsMode">
+        <label>Number of teams:</label>
+        <select id="teamCount"></select>
+    </div>
+
+    <div id="sizeMode" style="display:none;">
+        <label>Team size:</label>
+        <select id="teamSize"></select>
+    </div>
+
+    <br>
+
+    <button onclick="generateTeams()">Balance</button>
+    <button onclick="copyDiscord()">Copy Discord</button>
+</div>
+
+<div id="teamsResult"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
